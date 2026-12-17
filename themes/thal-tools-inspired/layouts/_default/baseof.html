@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" type="image/png" href="/images/favicon.png" />
+    <script>
+      try {
+        if (localStorage.getItem("thal-theme") === "dark") {
+          document.documentElement.dataset.theme = "dark";
+        }
+      } catch (error) {
+        // Use the default light theme if storage is unavailable.
+      }
+    </script>
+    <title>{{ if .Title }}{{ .Title }} | {{ end }}Thal Tools</title>
+
+    {{ $css := resources.Get "css/main.css" }} {{ if $css }}
+    <link rel="stylesheet" href="{{ $css.RelPermalink }}" />
+    {{ end }} {{ with .Params.tool_css }} {{ $toolCSS := resources.Get (printf
+    "css/%s" .) }} {{ if $toolCSS }}
+    <link rel="stylesheet" href="{{ $toolCSS.RelPermalink }}" />
+    {{ end }} {{ end }}
+  </head>
+  <body>
+    <div id="header">{{ partial "header.html" . }}</div>
+
+    {{ block "main" . }}{{ end }}
+
+    <div id="footer">{{ partial "footer.html" . }}</div>
+    {{ $js := resources.Get "js/theme-toggle.js" }}
+    <script src="{{ $js.RelPermalink }}" defer></script>
+  </body>
+</html>
