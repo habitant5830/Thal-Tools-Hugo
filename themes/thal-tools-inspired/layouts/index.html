@@ -1,151 +1,98 @@
 {{ define "main" }}
 <main>
-  <section class="greeting">
-    <h1 class="home-title">Thal Tools</h1>
-    <p>Same tools you use. But without bloat.</p>
+  <h1>Thal' Workspace</h1>
+
+  <label for="toolSearch">Search tools</label>
+  <input
+    type="search"
+    id="toolSearch"
+    placeholder="Find a tool..."
+    autocomplete="off"
+  />
+
+  <section aria-label="Files and media">
+    <h2>Files & Media</h2>
+    <ul class="tool-list">
+      <li>
+        <a href="/tools/document-compressor.html">Document Compressor</a>
+        <p>Compress documents and archives.</p>
+      </li>
+      <li>
+        <a href="/tools/image-compressor.html">Image Compressor</a>
+        <p>Reduce image file sizes.</p>
+      </li>
+      <li>
+        <a href="/tools/image-converter.html">Image Converter</a>
+        <p>Convert images between formats.</p>
+      </li>
+      <li>
+        <a href="/tools/image-metadata-cleaner.html">Image Metadata Cleaner</a>
+        <p>Inspect and remove image metadata.</p>
+      </li>
+    </ul>
   </section>
 
-  <section class="tool-collection">
-    <div class="section-heading">
-      <h2>Image Tools</h2>
-      <p>Simple utilities for working with images.</p>
-    </div>
-
-    <div class="tools-grid">
-      <a href="/tools/image-metadata-cleaner.html" class="tool-card">
-        <div>
-          <h3>Image Metadata Cleaner</h3>
-          <p>Remove hidden metadata from your images.</p>
-        </div>
-      </a>
-
-      <a href="/tools/image-converter.html" class="tool-card">
-        <div>
-          <h3>Image Converter</h3>
-          <p>Convert images into another format effortlessly.</p>
-        </div>
-      </a>
-    </div>
+  <section aria-label="Developer tools">
+    <h2>Developer Tools</h2>
+    <ul class="tool-list">
+      <li>
+        <a href="/tools/json-formatter.html">JSON Formatter</a>
+        <p>Format, validate, and minify JSON.</p>
+      </li>
+      <li>
+        <a href="/tools/xml-formatter.html">XML Formatter</a>
+        <p>Format and validate XML.</p>
+      </li>
+      <li>
+        <a href="/tools/html-to-markdown.html">HTML to Markdown</a>
+        <p>Convert HTML and Markdown.</p>
+      </li>
+    </ul>
   </section>
 
-  <section class="tool-collection">
-    <div class="section-heading">
-      <h2>File Tools</h2>
-      <p>Lightweight utilities for handling files in different formats.</p>
-    </div>
-
-    <div class="tools-grid">
-      <a href="/tools/image-compressor.html" class="tool-card">
-        <div>
-          <h3>Image Compressor</h3>
-          <p>Compress images into smaller size.</p>
-        </div>
-      </a>
-
-      <a href="/tools/document-compressor.html" class="tool-card">
-        <div>
-          <h3>Document Compressor</h3>
-          <p>Reduce the size of documents efficiently.</p>
-        </div>
-      </a>
-    </div>
+  <section aria-label="Writing and creativity">
+    <h2>Writing & Creativity</h2>
+    <ul class="tool-list">
+      <li>
+        <a href="/tools/spellchecker.html">Spellchecker</a>
+        <p>Check spelling with an offline dictionary.</p>
+      </li>
+      <li>
+        <a href="/tools/meme-generator.html">Meme Generator</a>
+        <p>Create memes from your images.</p>
+      </li>
+    </ul>
   </section>
 
-  <section class="tool-collection">
-    <div class="section-heading">
-      <h2>Developer Tools</h2>
-      <p>Lightweight utilities for working with structured data.</p>
-    </div>
-
-    <div class="tools-grid">
-      <a href="/tools/html-to-markdown.html" class="tool-card">
-        <div>
-          <h3>HTML ↔ Markdown Converter</h3>
-          <p>Easily convert HTML to Markdown and vice versa.</p>
-        </div>
-      </a>
-
-      <a href="/tools/xml-formatter.html" class="tool-card">
-        <div>
-          <h3>XML Formatter</h3>
-          <p>Format, validate and minify XML documents.</p>
-        </div>
-      </a>
-
-      <a href="/tools/json-formatter.html" class="tool-card">
-        <div>
-          <h3>JSON Formatter</h3>
-          <p>Format, validate and minify JSON documents.</p>
-        </div>
-      </a>
-    </div>
-  </section>
-
-  <section class="tool-collection">
-    <div class="section-heading">
-      <h2>Creative Tools</h2>
-      <p>Small tools for creative projects.</p>
-    </div>
-
-    <div class="tools-grid">
-      <a href="/tools/meme-generator.html" class="tool-card">
-        <div>
-          <h3>Meme Generator</h3>
-          <p>Create individual memes and combine multiple images.</p>
-        </div>
-      </a>
-    </div>
-  </section>
-
-  <section class="tool-collection upcoming-tools">
-    <div class="section-heading">
-      <h2>Upcoming Tools</h2>
-      <p>More lightweight utilities are in the works.</p>
-    </div>
-
-    <div class="tools-grid">
-      <div class="tool-card">
-        <div>
-          <h3>Image Collage Creator</h3>
-          <p>Create collages with multiple photos.</p>
-          <span class="tool-status">In development</span>
-        </div>
-      </div>
-
-      <div class="tool-card">
-        <div>
-          <h3>Document Converter</h3>
-          <p>Convert between common document formats.</p>
-          <span class="tool-status">Planned</span>
-        </div>
-      </div>
-
-      <div class="tool-card">
-        <div>
-          <h3>AI Privacy Analyzer</h3>
-          <p>Explore personal information exposed in AI conversations.</p>
-          <span class="tool-status">Planned</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="feedback-section">
-    <h2>Help improve Thal Tools</h2>
-    <p>
-      Found a bug, noticed something that needs fixing, or have an idea for an
-      improvement?
-    </p>
-    <p>
-      Your feedback and suggestions are welcome.
-      <a
-        href="https://github.com/habitant5830/Thal-Tools-Hugo/issues"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        Report an issue or share a suggestion on GitHub.
-      </a>
-    </p>
-  </section>
+  <p id="noSearchResults" hidden>No tools found.</p>
 </main>
+
+<script>
+  (() => {
+    const search = document.getElementById("toolSearch");
+    const sections = document.querySelectorAll("main section");
+    const empty = document.getElementById("noSearchResults");
+
+    search.addEventListener("input", () => {
+      const query = search.value.trim().toLowerCase();
+      let count = 0;
+
+      sections.forEach((section) => {
+        const items = section.querySelectorAll("li");
+        let visible = 0;
+
+        items.forEach((item) => {
+          const matches = item.textContent.toLowerCase().includes(query);
+          item.hidden = !matches;
+          if (matches) visible++;
+        });
+
+        section.hidden = visible === 0;
+        count += visible;
+      });
+
+      empty.hidden = count !== 0;
+    });
+  })();
+</script>
 {{ end }}

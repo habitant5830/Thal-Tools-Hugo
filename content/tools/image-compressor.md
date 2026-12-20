@@ -3,7 +3,6 @@ title: "Image Compressor"
 description: "Compress JPEG, PNG, and WebP images locally in your browser with Thal Tools."
 url: "/tools/image-compressor.html"
 layout: "single"
-tool_css: "tools/media-tools.css"
 tool_scripts:
   - "/js/vendor/UPNG.min.js"
   - "/js/image-compressor/image-compressor.js"

@@ -3,13 +3,11 @@ title: "Spellchecker"
 description: "Check spelling, find mistakes and correct your writing with an offline spellchecker."
 url: "/tools/spellchecker.html"
 layout: "single"
-tool_css: "tools/spellchecker.css"
 tool_scripts:
   - "/js/vendor/typo.js"
   - "/js/spellchecker/spellchecker.js"
 ---
 
-<main>
 <section class="tool-page spellchecker-tool">
 <div class="page-heading">
 <h1>Spellchecker</h1>
@@ -85,4 +83,3 @@ tool_scripts:
 <p><strong>Custom dictionary:</strong> Your saved words are stored in this browser. Clearing browser data or website storage can erase them. Export your dictionary to keep a backup.</p>
 </div>
 </section>
-</main>

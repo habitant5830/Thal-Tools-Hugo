@@ -3,12 +3,10 @@ title: "Meme Generator"
 description: "Create individual memes or combine multiple images into memes locally in your browser."
 url: "/tools/meme-generator.html"
 layout: "single"
-tool_css: "tools/meme-generator.css"
 tool_scripts:
   - "/js/meme-generator/meme-generator.js"
 ---
 
-<main>
 <section class="tool-page meme-generator">
 <header class="page-heading">
 <h1>Meme Generator</h1>
@@ -154,4 +152,3 @@ tool_scripts:
 </section>
 </section>
 </section>
-</main>

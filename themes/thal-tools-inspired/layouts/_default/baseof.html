@@ -5,22 +5,30 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="icon" type="image/png" href="/images/favicon.png" />
     <script>
-      try {
-        if (localStorage.getItem("thal-theme") === "dark") {
-          document.documentElement.dataset.theme = "dark";
+      (() => {
+        try {
+          const preference = localStorage.getItem("thal-theme") || "system";
+          const systemDark = window.matchMedia(
+            "(prefers-color-scheme: dark)",
+          ).matches;
+          const theme =
+            preference === "system"
+              ? systemDark
+                ? "dark"
+                : "light"
+              : preference;
+          document.documentElement.dataset.theme = theme;
+          document.documentElement.dataset.themePreference = preference;
+        } catch (error) {
+          document.documentElement.dataset.theme = "light";
+          document.documentElement.dataset.themePreference = "system";
         }
-      } catch (error) {
-        // Use the default light theme if storage is unavailable.
-      }
+      })();
     </script>
-    <title>{{ if .Title }}{{ .Title }} | {{ end }}Thal Tools</title>
-
+    <title>{{ if .Title }}{{ .Title }} | {{ end }}Thal' Workspace</title>
     {{ $css := resources.Get "css/main.css" }} {{ if $css }}
     <link rel="stylesheet" href="{{ $css.RelPermalink }}" />
-    {{ end }} {{ with .Params.tool_css }} {{ $toolCSS := resources.Get (printf
-    "css/%s" .) }} {{ if $toolCSS }}
-    <link rel="stylesheet" href="{{ $toolCSS.RelPermalink }}" />
-    {{ end }} {{ end }}
+    {{ end }}
   </head>
   <body>
     <div id="header">{{ partial "header.html" . }}</div>

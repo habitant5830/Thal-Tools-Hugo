@@ -1,27 +1,47 @@
-const themeToggle = document.getElementById("themeToggle");
-const themeToggleIcon = document.getElementById("themeToggleIcon");
+(() => {
+  const toggle = document.getElementById("themeToggle");
+  const root = document.documentElement;
+  const media = window.matchMedia("(prefers-color-scheme: dark)");
 
-if (themeToggle && themeToggleIcon) {
-  function updateThemeButton() {
-    const isDark = document.documentElement.dataset.theme === "dark";
+  let preference = "system";
 
-    themeToggleIcon.textContent = isDark ? "☀" : "☾";
+  try {
+    preference = localStorage.getItem("thal-theme") || "system";
+  } catch (error) {}
 
-    const label = isDark ? "Switch to light theme" : "Switch to dark theme";
+  function applyTheme() {
+    const theme =
+      preference === "system" ? (media.matches ? "dark" : "light") : preference;
 
-    themeToggle.setAttribute("aria-label", label);
-    themeToggle.setAttribute("title", label);
+    root.dataset.theme = theme;
+    root.dataset.themePreference = preference;
+
+    if (toggle) {
+      toggle.textContent = theme === "dark" ? "☀" : "☾";
+
+      const label =
+        theme === "dark" ? "Switch to light theme" : "Switch to dark theme";
+
+      toggle.setAttribute("aria-label", label);
+      toggle.setAttribute("title", label);
+    }
   }
 
-  updateThemeButton();
+  applyTheme();
 
-  themeToggle.addEventListener("click", () => {
-    const isDark = document.documentElement.dataset.theme === "dark";
-    const nextTheme = isDark ? "light" : "dark";
+  if (toggle) {
+    toggle.addEventListener("click", () => {
+      preference = root.dataset.theme === "dark" ? "light" : "dark";
 
-    document.documentElement.dataset.theme = nextTheme;
-    localStorage.setItem("thal-theme", nextTheme);
+      try {
+        localStorage.setItem("thal-theme", preference);
+      } catch (error) {}
 
-    updateThemeButton();
+      applyTheme();
+    });
+  }
+
+  media.addEventListener("change", () => {
+    if (preference === "system") applyTheme();
   });
-}
+})();

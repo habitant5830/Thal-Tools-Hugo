@@ -1,59 +1,75 @@
 ---
 title: "Privacy Policy"
-description: "Learn how Thal Tools respects your privacy through local processing, minimal data collection and open-source software."
+description: "Learn how Thal' Tools handles information, local processing, browser storage and third-party services."
 url: "/privacy.html"
 ---
 
 <article class="privacy-page">
 <header class="page-heading">
 <h1>Privacy Policy</h1>
-<p>Your privacy is not a feature. It is a principle.</p>
-<p>Effective date: 6 December 2026</p>
+<p>Useful tools should respect the people who use them.</p>
+<p>Effective date: 19 December 2026</p>
 </header>
+
 <section>
 <h2>Our approach to privacy</h2>
-<p>Thal Tools is built around a simple principle: software should respect the privacy and freedom of the people who use it.</p>
-<p>We do not operate user accounts, collect personal information for analytics, display advertisements or track visitors. Our tools are designed to work locally in your browser, without requiring an application backend.</p>
+<p>Thal' Tools is designed to provide practical utilities without requiring user accounts or unnecessary personal information.</p>
+<p>The website does not intentionally integrate advertising or analytics services. Individual tools are designed to process content in your browser whenever practical. The details can vary between tools, so please also read any processing information displayed on the tool you use.</p>
 </section>
+
 <section>
 <h2>Local processing</h2>
-<p>Tools that work with your files process them directly in your browser. Your files are not uploaded to Thal Tools or sent to an application server for processing.</p>
-<p>Files remain under your control on your device. Processing takes place within your browser, and the website does not maintain a copy of your files.</p>
+<p>Some tools process your files and content directly in your browser rather than uploading them to an application server.</p>
+<p>For example, the HTML to Markdown Converter uses browser-based libraries to perform its conversions. An inspection of its conversion code found no requests that transmit the content being converted to Thal' Tools servers or to the library providers.</p>
+<p>This description applies to the inspected converter. It should not be taken as a guarantee that every tool or future feature works in exactly the same way. Check the relevant tool's own notice for details.</p>
 </section>
+
 <section>
-<h2>Information we collect</h2>
-<p>Thal Tools does not intentionally collect personal information through its tools. We do not ask you to create an account, register, provide personal details or submit files to use them.</p>
-<p>We do not use analytics, advertising networks, tracking pixels or third-party tracking scripts.</p>
+<h2>Third-party libraries and services</h2>
+<p>The HTML to Markdown Converter loads some open-source JavaScript libraries from jsDelivr, a third-party content delivery network. These libraries include Turndown, its GFM plugin, Marked and DOMPurify.</p>
+<p>Your browser requests these library files directly from the CDN. The CDN provider may receive technical information associated with those requests, such as your IP address, browser information and requested resource. The converter's inspected code does not send your input or converted content to the CDN.</p>
+<p>Third-party services operate under their own privacy policies and practices. If additional external services are introduced, their use should be assessed and reflected in this policy.</p>
 </section>
+
 <section>
-<h2>Website hosting</h2>
-<p>Thal Tools is hosted using Cloudflare Pages, which delivers the website's static files to your browser.</p>
-<p>Like other hosting and network providers, Cloudflare may process technical information associated with website requests, such as IP addresses and request metadata, for security, reliability and network operations.</p>
-<p>This infrastructure-level processing is separate from Thal Tools' own application functionality and is subject to Cloudflare's privacy practices.</p>
-<p>You can read <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare's Privacy Policy</a>.</p>
+<h2>Information and website hosting</h2>
+<p>Thal' Tools does not require you to register, create an account or provide personal details to use its tools.</p>
+<p>The website is hosted using Cloudflare Pages. Like other hosting and network providers, Cloudflare may process technical information associated with website requests, such as IP addresses and request metadata, for security, reliability and network operations.</p>
+<p>This infrastructure-level processing is separate from the functionality of the tools and is subject to Cloudflare's privacy practices.</p>
+<p>Read <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare's Privacy Policy</a>.</p>
 </section>
+
 <section>
-<h2>Cookies and tracking</h2>
-<p>Thal Tools does not intentionally use cookies or similar technologies for advertising, analytics or visitor tracking.</p>
-<p>Your browser may independently store information or apply its own privacy and security features. Any infrastructure-level technologies used by our hosting provider are governed by that provider's policies.</p>
+<h2>Browser storage</h2>
+<p>Thal' Tools stores your selected colour theme preference in your browser's local storage so that your preference can be remembered when you return to the website.</p>
+<p>This preference is stored on your device and is not used by the website to identify you. You can clear it through your browser's site-data settings.</p>
 </section>
+
 <section>
-<h2>Third-party services</h2>
-<p>Thal Tools does not embed third-party analytics, advertising services, external fonts or third-party scripts into its application.</p>
-<p>If you choose to follow an external link, such as a link to our source code repository, you will be visiting another service with its own privacy policy and practices.</p>
+<h2>Cookies, analytics and advertising</h2>
+<p>The project does not intentionally use cookies or similar technologies for analytics, advertising or visitor tracking. It does not intentionally integrate analytics or advertising services into the website.</p>
+<p>Hosting providers and third-party services may use their own technologies as described in their respective privacy policies.</p>
 </section>
+
+<section>
+<h2>External links</h2>
+<p>The website may link to external services, including its source code repository. Following an external link takes you to a service that operates independently and has its own privacy policy and practices.</p>
+</section>
+
 <section>
 <h2>Open source and transparency</h2>
-<p>Thal Tools is an open-source project. Its source code is publicly available so anyone can inspect how it works, understand its behaviour, suggest improvements or contribute to its development.</p>
-<p>We believe that privacy should be supported by transparent software rather than empty promises.</p>
-<p><a href="https://github.com/habitant5830/Pocket-Tools">View the Thal Tools source code</a></p>
+<p>Thal' Tools is an open-source project. Its source code is available for anyone to inspect, understand, suggest improvements to or contribute to.</p>
+<p>We believe privacy should be supported by transparent software rather than empty promises.</p>
+<p><a href="https://github.com/habitant5830/Thal-Tools-Hugo">View the Thal' Tools source code</a>.</p>
 </section>
+
 <section>
 <h2>Changes to this policy</h2>
-<p>This policy may be updated when Thal Tools introduces new functionality or when its privacy practices change. Any updated version will be published on this page with a revised effective date.</p>
+<p>This policy may be updated when the website introduces new functionality or when its privacy practices change. Any updated version will be published on this page with a revised effective date.</p>
 </section>
+
 <section>
 <h2>Contact</h2>
-<p>For questions or concerns about this Privacy Policy, please contact the project maintainer through the project's GitHub repository. Avoid sharing personal information in public discussions.</p>
+<p>For questions or concerns about this policy, please contact the project maintainer through the <a href="https://github.com/habitant5830/Thal-Tools-Hugo">GitHub repository</a>. Avoid sharing personal information in public discussions.</p>
 </section>
 </article>

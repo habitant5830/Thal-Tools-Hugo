@@ -4,7 +4,6 @@ title: "Image Metadata Cleaner"
 description: "Remove image metadata locally in your browser with Thal Tools."
 url: "/tools/image-metadata-cleaner.html"
 layout: "single"
-tool_css: "tools/image-metadata-cleaner.css"
 tool_scripts:
   - "/js/image-metadata/image-metadata-reader.js"
   - "/js/image-metadata/image-metadata-cleaner.js"

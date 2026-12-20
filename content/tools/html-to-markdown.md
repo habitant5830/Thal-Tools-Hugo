@@ -4,7 +4,6 @@ title: "HTML to Markdown Converter"
 description: "Convert HTML to Markdown and Markdown to HTML instantly. Free, private, browser-based converter by Thal Tools."
 url: "/tools/html-to-markdown.html"
 layout: "single"
-tool_css: "tools/html-to-markdown.css"
 tool_scripts:
   - "https://cdn.jsdelivr.net/npm/turndown@7.2.0/dist/turndown.js"
   - "https://cdn.jsdelivr.net/npm/turndown-plugin-gfm@1.0.2/dist/turndown-plugin-gfm.js"

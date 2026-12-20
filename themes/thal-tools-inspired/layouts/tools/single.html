@@ -1,9 +1,6 @@
 {{ define "main" }}
-<main>
-  {{ .Content }}
-</main>
+<main>{{ .Content }}</main>
 
 {{ range .Params.tool_scripts }}
-  <script src="{{ . }}" defer></script>
-{{ end }}
-{{ end }}
+<script src="{{ . }}" defer></script>
+{{ end }} {{ end }}

@@ -1,10 +1,8 @@
-
 ---
 title: "Document Compressor"
 description: "Compress PDF, Office documents and ZIP archives locally in your browser."
 url: "/tools/document-compressor.html"
 layout: "single"
-tool_css: "tools/document-compressor.css"
 tool_scripts:
   - "/js/vendor/fflate.js"
   - "/js/document-compressor/document-compressor.js"
@@ -73,6 +71,7 @@ reduce image quality. Text and document structure are preserved.
 
 <label for="pdfImageQuality">Image quality</label>
 <select id="pdfImageQuality" disabled>
+
 <option value="0.88">High quality</option>
 <option value="0.78" selected>Balanced</option>
 <option value="0.65">Smaller file</option>

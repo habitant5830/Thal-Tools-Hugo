@@ -4,7 +4,6 @@ title: "Image Converter"
 description: "Convert images between popular formats locally in your browser with Thal Tools."
 url: "/tools/image-converter.html"
 layout: "single"
-tool_css: "tools/media-tools.css"
 tool_scripts:
   - "/js/image-converter/image-converter.js"
 ---

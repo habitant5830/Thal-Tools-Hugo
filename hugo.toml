@@ -1,8 +1,8 @@
 theme = "thal-tools-inspired"
 
-baseURL = 'https://example.org/'
-languageCode = 'en-us'
-title = 'My New Hugo Site'
+baseURL = "https://thal-tools.pages.dev/"
+languageCode = "en-us"
+title = "Thal' Workspace"
 
 [markup.goldmark.renderer]
 unsafe = true
