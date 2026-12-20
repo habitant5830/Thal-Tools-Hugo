@@ -3,7 +3,9 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f7f6f2" />
     <link rel="icon" type="image/png" href="/images/favicon.png" />
+
     <script>
       (() => {
         try {
@@ -11,12 +13,14 @@
           const systemDark = window.matchMedia(
             "(prefers-color-scheme: dark)",
           ).matches;
+
           const theme =
             preference === "system"
               ? systemDark
                 ? "dark"
                 : "light"
               : preference;
+
           document.documentElement.dataset.theme = theme;
           document.documentElement.dataset.themePreference = preference;
         } catch (error) {
@@ -25,17 +29,48 @@
         }
       })();
     </script>
+
     <title>{{ if .Title }}{{ .Title }} | {{ end }}Thal' Workspace</title>
+
     {{ $css := resources.Get "css/main.css" }} {{ if $css }}
     <link rel="stylesheet" href="{{ $css.RelPermalink }}" />
-    {{ end }}
+    {{ end }} {{ with .Params.tool_css }} {{ with resources.Get . }}
+    <link rel="stylesheet" href="{{ .RelPermalink }}" />
+    {{ end }} {{ end }}
   </head>
+
   <body>
-    <div id="header">{{ partial "header.html" . }}</div>
+    <div class="workspace-shell">
+      {{ partial "header.html" . }}
 
-    {{ block "main" . }}{{ end }}
+      <div class="workspace-main">
+        <div class="workspace-topbar">
+          <div class="topbar-heading">
+            <span class="topbar-eyebrow">THAL' WORKSPACE</span>
+            <span class="topbar-title"
+              >{{ if .IsHome }}Overview{{ else }}{{ .Title }}{{ end }}</span
+            >
+          </div>
 
-    <div id="footer">{{ partial "footer.html" . }}</div>
+          <div class="header-actions">
+            <button
+              type="button"
+              id="themeToggle"
+              class="theme-toggle"
+              aria-label="Switch colour theme"
+              title="Switch colour theme"
+            >
+              ☾
+            </button>
+          </div>
+        </div>
+
+        <div class="workspace-content">{{ block "main" . }}{{ end }}</div>
+
+        <div id="footer">{{ partial "footer.html" . }}</div>
+      </div>
+    </div>
+
     {{ $js := resources.Get "js/theme-toggle.js" }}
     <script src="{{ $js.RelPermalink }}" defer></script>
   </body>

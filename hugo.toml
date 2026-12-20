@@ -2,7 +2,7 @@ theme = "thal-tools-inspired"
 
 baseURL = "https://thal-tools.pages.dev/"
 languageCode = "en-us"
-title = "Thal' Workspace"
+title = "Thal Tools"
 
 [markup.goldmark.renderer]
 unsafe = true

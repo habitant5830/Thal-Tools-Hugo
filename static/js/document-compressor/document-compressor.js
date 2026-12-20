@@ -486,6 +486,26 @@ async function compressPdfFile(file) {
   };
 }
 
+async function validateOfficeArchive(file, extension) {
+  if (!["docx", "pptx", "xlsx"].includes(extension)) {
+    return;
+  }
+
+  const header = new Uint8Array(await file.slice(0, 512).arrayBuffer());
+
+  const signature = String.fromCharCode(...header);
+
+  if (
+    signature.startsWith("<?xml") ||
+    signature.startsWith("\uFEFF<?xml") ||
+    signature.includes("mso-application")
+  ) {
+    throw new Error(
+      "This file appears to be an XML-based Office document, not a valid DOCX, PPTX, or XLSX archive. Please export it in the correct format.",
+    );
+  }
+}
+
 async function compressFile(file) {
   const extension = getFileExtension(file.name);
 
@@ -507,6 +527,8 @@ async function compressFile(file) {
   if (!window.fflate) {
     throw new Error("Archive compression library could not be loaded.");
   }
+  await validateOfficeArchive(file, extension);
+
   const input = new Uint8Array(await file.arrayBuffer());
 
   const entries = await unzipArchive(input);

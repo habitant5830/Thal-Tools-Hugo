@@ -1,5 +1,15 @@
 {{ define "main" }}
-<main>{{ .Content }}</main>
+<main class="tool-page">
+  <header class="tool-page-header">
+    <span class="section-kicker">THAL' WORKSPACE / TOOL</span>
+    <h1>{{ .Title }}</h1>
+    {{ with .Description }}
+    <p>{{ . }}</p>
+    {{ end }}
+  </header>
+
+  <section class="tool-interface">{{ .Content }}</section>
+</main>
 
 {{ range .Params.tool_scripts }}
 <script src="{{ . }}" defer></script>

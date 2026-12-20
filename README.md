@@ -20,6 +20,7 @@ The project is independently maintained and built with simplicity, accessibility
 
 ### Developer Tools
 
+- CSS Optimizer
 - HTML to Markdown Converter
 - JSON Formatter
 - XML Formatter

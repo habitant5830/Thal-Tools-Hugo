@@ -1,25 +1,67 @@
-<header class="site-header">
-  <a href="/" class="brand" aria-label="Thal' Workspace home">
-    <span>Thal'<strong> Workspace</strong></span>
+<aside class="workspace-sidebar">
+  <a href="/" class="workspace-brand" aria-label="Thal Workspace home">
+    <span class="brand-mark">T.</span>
+    <span class="brand-name">Thal'<strong> Workspace</strong></span>
   </a>
 
-  <div class="header-actions">
-    <button
-      type="button"
-      id="themeToggle"
-      class="theme-toggle"
-      aria-label="Switch colour theme"
-      title="Switch colour theme"
-    >
-      ☾
-    </button>
+  <div class="sidebar-divider"></div>
+
+  <nav class="sidebar-navigation" aria-label="Main navigation">
+    <span class="sidebar-label">WORKSPACE</span>
+
+    <a href="/" class="sidebar-link{{ if .IsHome }} active{{ end }}">
+      <span class="sidebar-icon">⌂</span>
+      <span>Overview</span>
+    </a>
 
     <a
-      href="/about.html"
-      class="about-link"
-      aria-label="About Thal' Workspace"
-      title="About"
-      >ⓘ</a
+      href="{{ if .IsHome }}#tools{{ else }}/#tools{{ end }}"
+      class="sidebar-link"
     >
+      <span class="sidebar-icon">▦</span>
+      <span>All tools</span>
+    </a>
+
+    <span class="sidebar-label">CATEGORIES</span>
+
+    <a
+      href="{{ if .IsHome }}#files-media{{ else }}/#files-media{{ end }}"
+      class="sidebar-link"
+    >
+      <span class="sidebar-icon">▧</span>
+      <span>Files & Media</span>
+    </a>
+
+    <a
+      href="{{ if .IsHome }}#developer-tools{{ else }}/#developer-tools{{ end }}"
+      class="sidebar-link"
+    >
+      <span class="sidebar-icon">{ }</span>
+      <span>Developer tools</span>
+    </a>
+
+    <a
+      href="{{ if .IsHome }}#writing-creativity{{ else }}/#writing-creativity{{ end }}"
+      class="sidebar-link"
+    >
+      <span class="sidebar-icon">✎</span>
+      <span>Writing & Creativity</span>
+    </a>
+    <span class="sidebar-label">INFORMATION</span>
+
+    <a href="/about.html" class="sidebar-link">
+      <span class="sidebar-icon">ⓘ</span>
+      <span>About</span>
+    </a>
+
+    <a href="/privacy.html" class="sidebar-link">
+      <span class="sidebar-icon">◇</span>
+      <span>Privacy</span>
+    </a>
+  </nav>
+
+  <div class="sidebar-bottom">
+    <span class="sidebar-status"></span>
+    <span>Free & open source</span>
   </div>
-</header>
+</aside>
